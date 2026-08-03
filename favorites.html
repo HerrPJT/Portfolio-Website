@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Favorites — Pedro Tomás</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Space+Mono:wght@400;700&family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+
+<!-- NAV -->
+<nav>
+  <a href="index.html" class="nav-logo">Pedro <span>Tomás</span></a>
+  <ul class="nav-links">
+    <li><a href="about.html">About</a></li>
+    <li><a href="projects.html">Projects</a></li>
+    <li><a href="favorites.html" class="active">Favorites</a></li>
+    <li><a href="index.html#contact" class="nav-cta">Contact</a></li>
+  </ul>
+</nav>
+
+<div class="container page-header">
+  <a href="index.html" class="back-link">
+    <svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><line x1="19" y1="12" x2="5" y2="12"/><polyline points="12 19 5 12 12 5"/></svg>
+    Home
+  </a>
+  <p class="section-label">Favorites</p>
+  <h1 class="section-title">What I'm into</h1>
+  <p class="page-dek">
+    Everything below is a placeholder example so you can see the shape of the page — swap each item for your own picks and notes.
+    This page is meant to say something about how you think, not just what you've built.
+  </p>
+</div>
+
+<section style="padding-top:0;">
+  <div class="container">
+    <div class="favorites-grid">
+
+      <!-- BOOKS -->
+      <div class="fav-category">
+        <div class="fav-category-head">
+          <h2 class="fav-category-title">Books I recommend</h2>
+          <span class="fav-category-note">example — swap for yours</span>
+        </div>
+        <div class="fav-items">
+          <div class="fav-item">
+            <div>
+              <div class="fav-item-title">Modern Robotics <span>— Lynch &amp; Park</span></div>
+              <p class="fav-item-note">The kinematics and control reference I keep coming back to. Dense, but every derivation earns its place.</p>
+            </div>
+            <span class="fav-item-tag">Robotics</span>
+          </div>
+          <div class="fav-item">
+            <div>
+              <div class="fav-item-title">The Design of Everyday Things <span>— Don Norman</span></div>
+              <p class="fav-item-note">Changed how I think about the glove and controller interfaces on B.R.A.T. — good design is invisible until it's missing.</p>
+            </div>
+            <span class="fav-item-tag">HRI / Design</span>
+          </div>
+          <div class="fav-item">
+            <div>
+              <div class="fav-item-title">Structure and Interpretation of Computer Programs <span>— Abelson &amp; Sussman</span></div>
+              <p class="fav-item-note">Not directly related to hardware, but it's the book that taught me to actually think in code, not just write it.</p>
+            </div>
+            <span class="fav-item-tag">CS Fundamentals</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- PODCASTS -->
+      <div class="fav-category">
+        <div class="fav-category-head">
+          <h2 class="fav-category-title">Podcasts I enjoy</h2>
+          <span class="fav-category-note">example — swap for yours</span>
+        </div>
+        <div class="fav-items">
+          <div class="fav-item">
+            <div>
+              <div class="fav-item-title">Lex Fridman Podcast</div>
+              <p class="fav-item-note">Long-form interviews with roboticists and AI researchers — good for long lab nights.</p>
+            </div>
+            <span class="fav-item-tag">Robotics / AI</span>
+          </div>
+          <div class="fav-item">
+            <div>
+              <div class="fav-item-title">Embedded.fm</div>
+              <p class="fav-item-note">Practical, unglamorous conversations about firmware and hardware — closer to the day-to-day than most tech media.</p>
+            </div>
+            <span class="fav-item-tag">Embedded Systems</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- TOOLS -->
+      <div class="fav-category">
+        <div class="fav-category-head">
+          <h2 class="fav-category-title">Tools I use</h2>
+          <span class="fav-category-note">example — swap for yours</span>
+        </div>
+        <div class="fav-items">
+          <div class="fav-item">
+            <div>
+              <div class="fav-item-title">Edge Impulse</div>
+              <p class="fav-item-note">How I trained and deployed the voice model on B.R.A.T. — genuinely the fastest path from dataset to running model on a Pi.</p>
+            </div>
+            <span class="fav-item-tag">Edge ML</span>
+          </div>
+          <div class="fav-item">
+            <div>
+              <div class="fav-item-title">KiCad</div>
+              <p class="fav-item-note">Free, open-source, and good enough for every board I've needed to lay out so far.</p>
+            </div>
+            <span class="fav-item-tag">EDA</span>
+          </div>
+          <div class="fav-item">
+            <div>
+              <div class="fav-item-title">VS Code + PlatformIO</div>
+              <p class="fav-item-note">My default for anything Arduino or embedded — better autocomplete and debugging than the stock IDE.</p>
+            </div>
+            <span class="fav-item-tag">Firmware</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- PAPERS -->
+      <div class="fav-category">
+        <div class="fav-category-head">
+          <h2 class="fav-category-title">Papers worth your time</h2>
+          <span class="fav-category-note">example — swap for yours</span>
+        </div>
+        <div class="fav-items">
+          <div class="fav-item">
+            <div>
+              <div class="fav-item-title">ORB-SLAM: A Versatile and Accurate Monocular SLAM System <span>— Mur-Artal et al.</span></div>
+              <p class="fav-item-note">Readable even if SLAM isn't your focus — a good example of a system paper that's honest about its trade-offs.</p>
+            </div>
+            <span class="fav-item-tag">SLAM</span>
+          </div>
+          <div class="fav-item">
+            <div>
+              <div class="fav-item-title">Attention Is All You Need <span>— Vaswani et al.</span></div>
+              <p class="fav-item-note">Not robotics, but foundational enough that I think every ML-adjacent engineer should read it once, slowly.</p>
+            </div>
+            <span class="fav-item-tag">ML</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- NOW LEARNING -->
+      <div class="fav-category">
+        <div class="fav-category-head">
+          <h2 class="fav-category-title">Currently learning</h2>
+          <span class="fav-category-note">example — swap for yours</span>
+        </div>
+        <div class="now-learning-list">
+          <div class="now-learning-item">
+            <span class="now-learning-status">In progress</span>
+            <span>ROS2 — porting the B.R.A.T. control stack over before I get to Aalto.</span>
+          </div>
+          <div class="now-learning-item">
+            <span class="now-learning-status">Reading up</span>
+            <span>Bayesian filtering methods, ahead of the Bayesian Data Analysis course this fall.</span>
+          </div>
+          <div class="now-learning-item">
+            <span class="now-learning-status">Curious about</span>
+            <span>Whether a Kalman filter would actually fix the IMU glove's drift, or if I need something heavier.</span>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="footer-inner">
+    <span class="footer-tag">Pedro Tomás · Coimbra &amp; Helsinki · 2025</span>
+    <div class="footer-links">
+      <a href="mailto:pedrojose.tomas2005@gmail.com">Email</a>
+      <a href="https://github.com/HerrPJT" target="_blank" rel="noopener">GitHub</a>
+      <a href="https://www.linkedin.com/in/pedro-tomas-pt2005/" target="_blank" rel="noopener">LinkedIn</a>
+    </div>
+  </div>
+</footer>
+
+</body>
+</html>

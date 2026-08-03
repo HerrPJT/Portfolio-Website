@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>About — Pedro Tomás</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Space+Mono:wght@400;700&family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+
+<!-- NAV -->
+<nav>
+  <a href="index.html" class="nav-logo">Pedro <span>Tomás</span></a>
+  <ul class="nav-links">
+    <li><a href="about.html" class="active">About</a></li>
+    <li><a href="projects.html">Projects</a></li>
+    <li><a href="favorites.html">Favorites</a></li>
+    <li><a href="index.html#contact" class="nav-cta">Contact</a></li>
+  </ul>
+</nav>
+
+<div class="container page-header">
+  <a href="index.html" class="back-link">
+    <svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><line x1="19" y1="12" x2="5" y2="12"/><polyline points="12 19 5 12 12 5"/></svg>
+    Home
+  </a>
+  <p class="section-label">About</p>
+  <h1 class="section-title">The full story</h1>
+  <p class="page-dek">Everything the homepage didn't have room for — how I ended up here, how I work, and where I'm headed next.</p>
+</div>
+
+<!-- ABOUT FULL -->
+<section id="about" style="padding-top: 0;">
+  <div class="container">
+    <div class="about-full-grid">
+      <div class="about-full-text">
+        <p>
+          I'm a final-year Electrical and Computer Engineering student who gravitates toward the intersection of hardware and intelligent software.
+          I like problems that require you to understand both the physics and the code — the ones where a bug could be in your control loop, your wiring, or your training data, and you have to figure out which.
+        </p>
+        <p>
+          I didn't start out planning to build robots. Circuit analysis and signal systems classes gave me the fundamentals, but it was the first time I got a servo to respond to a line of code — badly, jittering, completely wrong — that I got hooked.
+          From there it was a fairly direct line: programming a glove-based control system, training a voice ML model that runs on a Raspberry Pi, writing low-level C for networked applications, and eventually building a full robotic arm with a team.
+        </p>
+        <p class="pull-quote">
+          I'm most interested in the gap between research-grade robotics and things that actually work outside a lab.
+        </p>
+        <p>
+          That's part of why I'm heading to <strong>Aalto University</strong> for an Erasmus exchange as part of my MSc in Robotics.
+          The coursework — autonomous mobile robots, computer vision, Bayesian data analysis, digital and optimal control — is exactly the theoretical backbone I want under the hands-on instincts I've already built.
+        </p>
+        <p>
+          Outside of coursework and projects, I've mentored younger students through a robotics competition, which taught me as much about explaining ideas clearly as it did about the robots themselves.
+          I'm generally the person on a team who wants to understand every layer of a system, not just the layer I'm responsible for.
+        </p>
+        <p>
+          Right now I'm based in Coimbra, Portugal, and relocating to Helsinki, Finland for the exchange.
+          I'm looking for research collaborations and internships in robotic manipulation, embedded ML, or human-robot interaction — reach out if that overlaps with what you're building.
+        </p>
+      </div>
+
+      <div class="about-side">
+        <div class="fact-card">
+          <div class="fact-card-label">Currently</div>
+          <div class="fact-card-value">MSc Robotics student · Erasmus at Aalto University, Finland</div>
+        </div>
+        <div class="fact-card">
+          <div class="fact-card-label">Background</div>
+          <div class="fact-card-value">Electrical &amp; Computer Engineering · Universidade de Coimbra</div>
+        </div>
+        <div class="fact-card">
+          <div class="fact-card-label">Based in</div>
+          <div class="fact-card-value">Coimbra, Portugal &nbsp;·&nbsp; relocating to Helsinki</div>
+        </div>
+        <div class="fact-card">
+          <div class="fact-card-label">Languages</div>
+          <div class="fact-card-value">Portuguese (native) &nbsp;·&nbsp; English (B2)</div>
+        </div>
+        <div class="fact-card">
+          <div class="fact-card-label">Interests</div>
+          <div class="fact-card-value">Robotic manipulation · Embedded ML · Human-robot interaction</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<hr class="divider">
+
+<!-- SKILLS -->
+<section id="skills">
+  <div class="container">
+    <p class="section-label">Skills</p>
+    <h2 class="section-title">What I work with</h2>
+    <div class="skills-grid">
+
+      <div class="skill-group">
+        <div class="skill-group-label">Programming</div>
+        <div class="skill-items">
+          <div class="skill-item"><span class="skill-name">C</span><span class="skill-level confident">Confident</span></div>
+          <div class="skill-item"><span class="skill-name">C++</span><span class="skill-level confident">Confident</span></div>
+          <div class="skill-item"><span class="skill-name">MATLAB</span><span class="skill-level confident">Confident</span></div>
+          <div class="skill-item"><span class="skill-name">Python</span><span class="skill-level basic">Basic</span></div>
+        </div>
+      </div>
+
+      <div class="skill-group">
+        <div class="skill-group-label">Hardware &amp; Embedded</div>
+        <div class="skill-items">
+          <div class="skill-item"><span class="skill-name">Arduino</span><span class="skill-level confident">Confident</span></div>
+          <div class="skill-item"><span class="skill-name">Servomotors</span><span class="skill-level confident">Confident</span></div>
+          <div class="skill-item"><span class="skill-name">IMU Sensors</span><span class="skill-level confident">Confident</span></div>
+          <div class="skill-item"><span class="skill-name">Raspberry Pi</span><span class="skill-level basic">Supporting</span></div>
+        </div>
+      </div>
+
+      <div class="skill-group">
+        <div class="skill-group-label">ML &amp; AI</div>
+        <div class="skill-items">
+          <div class="skill-item"><span class="skill-name">Edge Impulse</span><span class="skill-level confident">Confident</span></div>
+          <div class="skill-item"><span class="skill-name">Scikit-learn</span><span class="skill-level basic">Basic</span></div>
+          <div class="skill-item"><span class="skill-name">ML model training</span><span class="skill-level basic">Basic</span></div>
+        </div>
+      </div>
+
+      <div class="skill-group">
+        <div class="skill-group-label">Engineering</div>
+        <div class="skill-items">
+          <div class="skill-item"><span class="skill-name">Control Systems</span><span class="skill-level confident">Confident</span></div>
+          <div class="skill-item"><span class="skill-name">Signal Systems</span><span class="skill-level confident">Confident</span></div>
+          <div class="skill-item"><span class="skill-name">Circuit Analysis</span><span class="skill-level confident">Confident</span></div>
+          <div class="skill-item"><span class="skill-name">Electronics</span><span class="skill-level confident">Confident</span></div>
+        </div>
+      </div>
+
+      <div class="skill-group">
+        <div class="skill-group-label">Tools</div>
+        <div class="skill-items">
+          <div class="skill-item"><span class="skill-name">Git / GitHub</span><span class="skill-level basic">Basic</span></div>
+          <div class="skill-item"><span class="skill-name">KiCad</span><span class="skill-level basic">Basic</span></div>
+          <div class="skill-item"><span class="skill-name">Ultimaker Cura</span><span class="skill-level basic">Basic</span></div>
+          <div class="skill-item"><span class="skill-name">Linux / Bash</span><span class="skill-level basic">Basic</span></div>
+        </div>
+      </div>
+
+      <div class="skill-group">
+        <div class="skill-group-label">Soft Skills</div>
+        <div class="skill-items">
+          <div class="skill-item"><span class="skill-name">Project ideation &amp; ownership</span></div>
+          <div class="skill-item"><span class="skill-name">Cross-disciplinary problem solving</span></div>
+          <div class="skill-item"><span class="skill-name">Autonomous learning</span></div>
+          <div class="skill-item"><span class="skill-name">Technical communication</span></div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<hr class="divider">
+
+<!-- EDUCATION -->
+<section id="education">
+  <div class="container">
+    <p class="section-label">Education</p>
+    <h2 class="section-title">Where I've studied</h2>
+    <div class="edu-list">
+
+      <div class="edu-card">
+        <div class="edu-date">Sep 2025 –<br>Jun 2026<br>(expected)</div>
+        <div>
+          <div class="edu-degree">MSc in Robotics — Erasmus Exchange</div>
+          <div class="edu-school">Aalto University, Finland</div>
+          <div class="edu-detail">
+            Autonomous Mobile Robots · Computer Vision · Deep Learning · Digital and Optimal Control ·
+            Bayesian Data Analysis · Mechatronics Basics · Sensors and Measurement Methods ·
+            Modelling, Estimation and Dynamic Systems
+          </div>
+        </div>
+      </div>
+
+      <div class="edu-card">
+        <div class="edu-date">Sep 2023 –<br>Jun 2025</div>
+        <div>
+          <div class="edu-degree">Bachelor in Electrical and Computer Engineering</div>
+          <div class="edu-school">Universidade de Coimbra, Portugal</div>
+          <div class="edu-detail">Electricity and Energy · Electronics and Automation · EQF Level 6</div>
+        </div>
+      </div>
+
+      <div class="edu-card">
+        <div class="edu-date">Mar 2026</div>
+        <div>
+          <div class="edu-degree">Learning Mentor — BotOlympics</div>
+          <div class="edu-school">Coimbra, Portugal</div>
+          <div class="edu-detail">Mentored 20–50 participants in a robotics competition, providing technical guidance and coordinating sessions.</div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="footer-inner">
+    <span class="footer-tag">Pedro Tomás · Coimbra &amp; Helsinki · 2025</span>
+    <div class="footer-links">
+      <a href="mailto:pedrojose.tomas2005@gmail.com">Email</a>
+      <a href="https://github.com/HerrPJT" target="_blank" rel="noopener">GitHub</a>
+      <a href="https://www.linkedin.com/in/pedro-tomas-pt2005/" target="_blank" rel="noopener">LinkedIn</a>
+    </div>
+  </div>
+</footer>
+
+</body>
+</html>

@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pedro Tomás — Robotics Engineer</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Space+Mono:wght@400;700&family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+
+<!-- NAV -->
+<nav>
+  <a href="index.html" class="nav-logo">Pedro <span>Tomás</span></a>
+  <ul class="nav-links">
+    <li><a href="about.html">About</a></li>
+    <li><a href="projects.html">Projects</a></li>
+    <li><a href="favorites.html">Favorites</a></li>
+    <li><a href="index.html#contact" class="nav-cta">Contact</a></li>
+  </ul>
+</nav>
+
+<!-- HERO -->
+<section id="hero">
+  <div class="container-wide">
+    <div class="hero-grid">
+      <div>
+        <div class="hero-eyebrow">Available for research &amp; internship roles</div>
+        <h1 class="hero-name">Pedro Tomás</h1>
+        <p class="hero-role"><span id="role-text"></span><span id="cursor"></span></p>
+        <p class="hero-bio">
+          EE graduate from <strong>Universidade de Coimbra</strong>, heading into an MSc in Robotics with an Erasmus at <strong>Aalto University</strong>.
+          I build things that sense, move, and decide — from robotic arms with voice control to embedded ML models running on microcontrollers.
+        </p>
+        <div class="hero-actions">
+          <a href="projects.html" class="btn-primary">
+            <svg width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg>
+            See my projects
+          </a>
+          <a href="Pedro_Tomas_CV_Updated.pdf" class="btn-ghost" download>
+            <svg width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M21 15v4a2 2 0 01-2 2H5a2 2 0 01-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+            Download CV
+          </a>
+        </div>
+      </div>
+
+      <!-- PHOTO — replace the placeholder div below with:
+           <img src="your-photo.jpg" alt="Pedro Tomás"> -->
+      <div class="hero-photo-frame frame">
+        <div class="frame-corner tl"></div>
+        <div class="frame-corner tr"></div>
+        <div class="frame-corner bl"></div>
+        <div class="frame-corner br"></div>
+        <div class="frame-placeholder">
+          <svg fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24"><path d="M23 19a2 2 0 01-2 2H3a2 2 0 01-2-2V8a2 2 0 012-2h4l2-3h6l2 3h4a2 2 0 012 2z"/><circle cx="12" cy="13" r="4"/></svg>
+          <span>Photo goes here<br>swap this block for &lt;img&gt;</span>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="hero-scroll">
+    <svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><line x1="12" y1="5" x2="12" y2="19"/><polyline points="19 12 12 19 5 12"/></svg>
+    scroll
+  </div>
+</section>
+
+<hr class="divider">
+
+<!-- ABOUT TEASER -->
+<section id="about-teaser">
+  <div class="container">
+    <p class="section-label">01 — About</p>
+    <div class="about-teaser-grid">
+      <div class="about-teaser-text">
+        <p>
+          I'm a final-year Electrical and Computer Engineering student who gravitates toward the intersection of hardware and intelligent software —
+          the kind of problems that need you to understand both the physics and the code.
+        </p>
+        <p>
+          I'm heading to <strong>Aalto University</strong> for an Erasmus exchange as part of my MSc in Robotics, diving into autonomous mobile robots, computer vision, and Bayesian methods.
+        </p>
+        <a href="about.html" class="teaser-link">
+          Read the full story
+          <svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+        </a>
+      </div>
+      <div class="about-facts">
+        <div class="fact-card">
+          <div class="fact-card-label">Currently</div>
+          <div class="fact-card-value">MSc Robotics student · Erasmus at Aalto University, Finland</div>
+        </div>
+        <div class="fact-card">
+          <div class="fact-card-label">Background</div>
+          <div class="fact-card-value">Electrical &amp; Computer Engineering · Universidade de Coimbra</div>
+        </div>
+        <div class="fact-card">
+          <div class="fact-card-label">Based in</div>
+          <div class="fact-card-value">Coimbra, Portugal &nbsp;·&nbsp; relocating to Helsinki</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<hr class="divider">
+
+<!-- PROJECTS TEASER -->
+<section id="projects-teaser">
+  <div class="container">
+    <div class="teaser-header">
+      <div>
+        <p class="section-label">02 — Projects</p>
+        <h2 class="section-title">Things I've built</h2>
+      </div>
+      <a href="projects.html" class="teaser-link">
+        View all projects
+        <svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+      </a>
+    </div>
+    <div class="teaser-project-list">
+
+      <a href="projects.html#brat" class="teaser-project-row">
+        <span class="teaser-project-num">01</span>
+        <div>
+          <div class="teaser-project-title">B.R.A.T. — Bi-axial Robot Arm Technology</div>
+          <p class="teaser-project-desc">A robotic arm controlled by an IMU glove, a PS4 controller, or your voice — with an onboard voice ML model running on a Raspberry Pi.</p>
+        </div>
+        <span class="teaser-project-arrow"><svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></span>
+      </a>
+
+      <a href="projects.html#mefs" class="teaser-project-row">
+        <span class="teaser-project-num">02</span>
+        <div>
+          <div class="teaser-project-title">Meteorological &amp; Environmental Station</div>
+          <p class="teaser-project-desc">A physical sensor station reading temperature, humidity, and pressure — cross-checked live against the OpenMeteo API.</p>
+        </div>
+        <span class="teaser-project-arrow"><svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></span>
+      </a>
+
+      <a href="projects.html#ml-projects" class="teaser-project-row">
+        <span class="teaser-project-num">03</span>
+        <div>
+          <div class="teaser-project-title">ML Prediction from Real Datasets</div>
+          <p class="teaser-project-desc">Two independent models — predicting battle outcomes from historical data, and stress levels from sleep and screen-time patterns.</p>
+        </div>
+        <span class="teaser-project-arrow"><svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></span>
+      </a>
+
+    </div>
+  </div>
+</section>
+
+<hr class="divider">
+
+<!-- FAVORITES TEASER -->
+<section id="favorites-teaser">
+  <div class="container">
+    <p class="section-label">03 — Favorites</p>
+    <a href="favorites.html" style="display:block;">
+      <div class="favorites-card">
+        <div class="favorites-card-text">
+          <div class="favorites-card-title">What I'm into</div>
+          <p class="favorites-card-desc">
+            Books I recommend, podcasts I enjoy, tools I actually use, papers worth your time, and whatever I'm learning this month.
+            A glimpse into how I think, not just what I've shipped.
+          </p>
+          <div class="favorites-categories">
+            <span class="pill">Books</span>
+            <span class="pill">Podcasts</span>
+            <span class="pill">Tools</span>
+            <span class="pill">Papers</span>
+            <span class="pill">Now Learning</span>
+          </div>
+        </div>
+        <svg width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" style="stroke:var(--muted-mid)"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+      </div>
+    </a>
+  </div>
+</section>
+
+<hr class="divider">
+
+<!-- CONTACT -->
+<section id="contact">
+  <div class="container">
+    <p class="section-label">04 — Contact</p>
+    <h2 class="section-title">Let's talk</h2>
+    <div class="contact-inner">
+      <div class="contact-text">
+        <p>I'm open to research collaborations, internship opportunities, and conversations about robotics, embedded systems, or anything at the hardware-software boundary.</p>
+        <p>The best way to reach me is by email. You can also find my work on GitHub and connect on LinkedIn.</p>
+      </div>
+      <div class="contact-links">
+
+        <a href="mailto:pedrojose.tomas2005@gmail.com" class="contact-link-item">
+          <div class="contact-link-icon">
+            <svg fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24"><path d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"/></svg>
+          </div>
+          <div>
+            <div class="contact-link-label">Email</div>
+            <div class="contact-link-value">pedrojose.tomas2005@gmail.com</div>
+          </div>
+        </a>
+
+        <a href="https://github.com/HerrPJT" class="contact-link-item" target="_blank" rel="noopener">
+          <div class="contact-link-icon">
+            <svg fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 00-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0020 4.77 5.07 5.07 0 0019.91 1S18.73.65 16 2.48a13.38 13.38 0 00-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 005 4.77a5.44 5.44 0 00-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 009 18.13V22"/></svg>
+          </div>
+          <div>
+            <div class="contact-link-label">GitHub</div>
+            <div class="contact-link-value">github.com/HerrPJT</div>
+          </div>
+        </a>
+
+        <a href="https://www.linkedin.com/in/pedro-tomas-pt2005/" class="contact-link-item" target="_blank" rel="noopener">
+          <div class="contact-link-icon">
+            <svg fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24"><path d="M16 8a6 6 0 016 6v7h-4v-7a2 2 0 00-2-2 2 2 0 00-2 2v7h-4v-7a6 6 0 016-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg>
+          </div>
+          <div>
+            <div class="contact-link-label">LinkedIn</div>
+            <div class="contact-link-value">pedro-tomas-pt2005</div>
+          </div>
+        </a>
+
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="footer-inner">
+    <span class="footer-tag">Pedro Tomás · Coimbra &amp; Helsinki · 2025</span>
+    <div class="footer-links">
+      <a href="mailto:pedrojose.tomas2005@gmail.com">Email</a>
+      <a href="https://github.com/HerrPJT" target="_blank" rel="noopener">GitHub</a>
+      <a href="https://www.linkedin.com/in/pedro-tomas-pt2005/" target="_blank" rel="noopener">LinkedIn</a>
+    </div>
+  </div>
+</footer>
+
+</body>
+</html>
