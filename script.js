@@ -1,12 +1,14 @@
 const roles = [
-  "EE Graduate → Robotics MSc",
-  "Continuous Learner",
-  "Embedded Systems",
-  "Robotic Arm Builder",
-  "Currently: Aalto, Finland",
-  "Edge ML · Voice on Hardware",
+  "Electrical Enginnering Graduate → Robotics MSc",
+  "Polymath in the making",
+  "Learn → Work → Build → Enhance",
+  "Algorithms, Stations and Robots",
+  "Currently: Aalto, Finland ❄️",
+  "From AI to Hardware",
   "Builds Things That Move",
-  "C / C++ / Python",
+  "Runnning low on Neurons", 
+  "C / C++ / Matlab / Python",
+  "Electronics, Signal and Control Systems"
 ];
 
 const el = document.getElementById("role-text");
