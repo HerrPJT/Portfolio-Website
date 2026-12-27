@@ -1,10 +1,19 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Projects — Pedro Tomás</title>
+  <meta name="description" content="Robotics and embedded systems projects by Pedro Tomás, including B.R.A.T. and MEFS, a meteorological and energy forecast station.">
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Projects — Pedro Tomás">
+  <meta property="og:description" content="Robotics and embedded systems projects by Pedro Tomás, including B.R.A.T. and MEFS, a meteorological and energy forecast station.">
+  <meta property="og:image" content="og-image.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Projects — Pedro Tomás">
+  <meta name="twitter:description" content="Robotics and embedded systems projects by Pedro Tomás, including B.R.A.T. and MEFS, a meteorological and energy forecast station.">
+  <meta name="twitter:image" content="og-image.png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Space+Mono:wght@400;700&family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
@@ -12,7 +21,7 @@
   <script src="script.js" defer></script>
 </head>
 <body>
- 
+
 <!-- NAV -->
 <nav>
   <a href="index.html" class="nav-logo">Pedro <span>Tomás</span></a>
@@ -20,10 +29,11 @@
     <li><a href="about.html">About</a></li>
     <li><a href="projects.html" class="active">Projects</a></li>
     <li><a href="favorites.html">Favorites</a></li>
+    <li><a href="beyond.html">Beyond</a></li>
     <li><a href="index.html#contact" class="nav-cta">Contact</a></li>
   </ul>
 </nav>
- 
+
 <div class="container page-header">
   <a href="index.html" class="back-link">
     <svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><line x1="19" y1="12" x2="5" y2="12"/><polyline points="12 19 5 12 12 5"/></svg>
@@ -31,13 +41,13 @@
   </a>
   <p class="section-label">Projects</p>
   <h1 class="section-title">Things I've built</h1>
-  <p class="page-dek">Five projects, collapsed by default — click any to expand it. Coming from a link on the homepage jumps straight to that project, open, with the rest tucked away.</p>
+  <p class="page-dek">Six projects, collapsed by default — click any to expand it. Coming from a link on the homepage jumps straight to that project, open, with the rest tucked away.</p>
 </div>
- 
+
 <section style="padding-top:0;">
   <div class="container-wide">
     <div class="projects-accordion">
- 
+
       <!-- 01 — BRAT -->
       <details class="project-item featured" name="projects" id="brat">
         <summary class="project-summary">
@@ -55,70 +65,113 @@
         </summary>
         <div class="project-details">
           <div class="project-details-inner">
-            <div class="project-details-body">
-              <div class="project-details-text">
-                <p>
-                  B.R.A.T. is a robotic arm that can be driven three different ways: an IMU-equipped glove that mirrors arm movement, a PS4 controller for precise manual input, and voice commands for hands-free operation.
-                  A radar module scans the workspace to determine the optimal position for the arm to pick up a can, closing the loop between sensing and action.
-                </p>
-                <h3>My role</h3>
-                <p>
-                  I <strong>conceived the project</strong> and pitched it to my team, then built the two custom control interfaces myself: the glove system (reading an IMU over serial and mapping orientation to servo angles) and the PS4 controller integration.
-                  I calibrated all six servomotors for smooth, non-jittery motion, and trained and deployed a voice recognition model with <strong>Edge Impulse</strong>, running inference locally on a Raspberry Pi so the arm responds to spoken commands with no cloud round-trip.
-                </p>
-                <h3>What I'd do differently</h3>
-                <p>
-                  Given more time, I'd move the IMU fusion to a proper Kalman filter instead of a complementary filter — the glove is responsive but drifts slightly over long sessions.
-                  It's the first thing on my list if I revisit this project.
-                </p>
-                <div class="stack-pills">
-                  <span class="pill">Arduino</span>
-                  <span class="pill">Raspberry Pi</span>
-                  <span class="pill">Edge Impulse</span>
-                  <span class="pill">Python</span>
-                  <span class="pill">C++</span>
-                  <span class="pill">IMU</span>
-                  <span class="pill">Servomotors</span>
-                  <span class="pill">3D Printing</span>
-                </div>
-                <div class="project-links">
-                  <a href="https://github.com/HerrPJT/B.R.A.T.-Bi-axial-Robot-Arm-Technology-" class="project-link" target="_blank" rel="noopener">
-                    <svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 00-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0020 4.77 5.07 5.07 0 0019.91 1S18.73.65 16 2.48a13.38 13.38 0 00-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 005 4.77a5.44 5.44 0 00-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 009 18.13V22"/></svg>
-                    View on GitHub
-                  </a>
-                </div>
+            <div class="project-details-text">
+              <p>
+                B.R.A.T. is a robotic arm that can be driven three different ways: an IMU-equipped glove that mirrors arm movement, a PS4 controller for precise manual input, and voice commands for hands-free operation.
+                A radar module scans the workspace to determine the optimal position for the arm to pick up a can, closing the loop between sensing and action.
+              </p>
+              <h3>My role</h3>
+              <p>
+                I <strong>conceived the project</strong> and pitched it to my team, then built the two custom control interfaces myself: the glove system (reading an IMU over serial and mapping orientation to servo angles) and the PS4 controller integration.
+                I calibrated all six servomotors for smooth, non-jittery motion, and trained and deployed a voice recognition model with <strong>Edge Impulse</strong>, running inference locally on a Raspberry Pi so the arm responds to spoken commands with no cloud round-trip.
+              </p>
+              <div class="stat-row">
+                <div class="stat-chip"><span class="stat-num">3</span><span class="stat-label">Control Interfaces</span></div>
+                <div class="stat-chip"><span class="stat-num">6</span><span class="stat-label">Servos Calibrated</span></div>
+                <div class="stat-chip"><span class="stat-num">0</span><span class="stat-label">Cloud Round-Trips</span></div>
               </div>
- 
-              <!-- MEDIA — replace placeholders with real <img>/<video> -->
-              <div class="media-stack">
+              <div class="stack-pills">
+                <span class="pill">Arduino</span>
+                <span class="pill">Raspberry Pi</span>
+                <span class="pill">Edge Impulse</span>
+                <span class="pill">Python</span>
+                <span class="pill">C++</span>
+                <span class="pill">IMU</span>
+                <span class="pill">Servomotors</span>
+                <span class="pill">3D Printing</span>
+              </div>
+              <div class="project-links">
+                <a href="https://github.com/HerrPJT/B.R.A.T.-Bi-axial-Robot-Arm-Technology-" class="project-link" target="_blank" rel="noopener">
+                  <svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 00-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0020 4.77 5.07 5.07 0 0019.91 1S18.73.65 16 2.48a13.38 13.38 0 00-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 005 4.77a5.44 5.44 0 00-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 009 18.13V22"/></svg>
+                  View on GitHub
+                </a>
+              </div>
+            </div>
+
+            <!-- GALLERY — replace each placeholder with a real <img>; replace the video
+                 placeholder with a real <video controls><source src="brat-pitch.mp4" type="video/mp4"></video> -->
+            <div class="project-gallery">
+              <p class="gallery-label">Build gallery</p>
+              <div class="gallery-grid">
                 <div class="media-slot frame">
                   <div class="frame-corner tl"></div><div class="frame-corner tr"></div>
                   <div class="frame-corner bl"></div><div class="frame-corner br"></div>
                   <div class="frame-placeholder">
                     <svg fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24"><path d="M23 19a2 2 0 01-2 2H3a2 2 0 01-2-2V8a2 2 0 012-2h4l2-3h6l2 3h4a2 2 0 012 2z"/><circle cx="12" cy="13" r="4"/></svg>
-                    <span>Photo of the arm<br>swap for &lt;img&gt;</span>
+                    <span>Build photo<br>swap for &lt;img&gt;</span>
                   </div>
                 </div>
                 <div class="media-slot frame">
                   <div class="frame-corner tl"></div><div class="frame-corner tr"></div>
                   <div class="frame-corner bl"></div><div class="frame-corner br"></div>
                   <div class="frame-placeholder">
-                    <svg fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24"><polygon points="5 3 19 12 5 21 5 3"/></svg>
-                    <span>Demo clip<br>swap for &lt;video&gt;</span>
+                    <svg fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24"><path d="M23 19a2 2 0 01-2 2H3a2 2 0 01-2-2V8a2 2 0 012-2h4l2-3h6l2 3h4a2 2 0 012 2z"/><circle cx="12" cy="13" r="4"/></svg>
+                    <span>Build photo<br>swap for &lt;img&gt;</span>
                   </div>
+                </div>
+                <div class="media-slot frame">
+                  <div class="frame-corner tl"></div><div class="frame-corner tr"></div>
+                  <div class="frame-corner bl"></div><div class="frame-corner br"></div>
+                  <div class="frame-placeholder">
+                    <svg fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24"><path d="M23 19a2 2 0 01-2 2H3a2 2 0 01-2-2V8a2 2 0 012-2h4l2-3h6l2 3h4a2 2 0 012 2z"/><circle cx="12" cy="13" r="4"/></svg>
+                    <span>Build photo<br>swap for &lt;img&gt;</span>
+                  </div>
+                </div>
+                <div class="media-slot frame">
+                  <div class="frame-corner tl"></div><div class="frame-corner tr"></div>
+                  <div class="frame-corner bl"></div><div class="frame-corner br"></div>
+                  <div class="frame-placeholder">
+                    <svg fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24"><path d="M23 19a2 2 0 01-2 2H3a2 2 0 01-2-2V8a2 2 0 012-2h4l2-3h6l2 3h4a2 2 0 012 2z"/><circle cx="12" cy="13" r="4"/></svg>
+                    <span>Build photo<br>swap for &lt;img&gt;</span>
+                  </div>
+                </div>
+                <div class="media-slot frame">
+                  <div class="frame-corner tl"></div><div class="frame-corner tr"></div>
+                  <div class="frame-corner bl"></div><div class="frame-corner br"></div>
+                  <div class="frame-placeholder">
+                    <svg fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24"><path d="M23 19a2 2 0 01-2 2H3a2 2 0 01-2-2V8a2 2 0 012-2h4l2-3h6l2 3h4a2 2 0 012 2z"/><circle cx="12" cy="13" r="4"/></svg>
+                    <span>Build photo<br>swap for &lt;img&gt;</span>
+                  </div>
+                </div>
+                <div class="media-slot frame">
+                  <div class="frame-corner tl"></div><div class="frame-corner tr"></div>
+                  <div class="frame-corner bl"></div><div class="frame-corner br"></div>
+                  <div class="frame-placeholder">
+                    <svg fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24"><path d="M23 19a2 2 0 01-2 2H3a2 2 0 01-2-2V8a2 2 0 012-2h4l2-3h6l2 3h4a2 2 0 012 2z"/><circle cx="12" cy="13" r="4"/></svg>
+                    <span>Build photo<br>swap for &lt;img&gt;</span>
+                  </div>
+                </div>
+              </div>
+              <p class="gallery-label">Pitch presentation <span>— Portuguese, Portuguese subtitles</span></p>
+              <div class="gallery-video frame">
+                <div class="frame-corner tl"></div><div class="frame-corner tr"></div>
+                <div class="frame-corner bl"></div><div class="frame-corner br"></div>
+                <div class="frame-placeholder">
+                  <svg fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24"><polygon points="5 3 19 12 5 21 5 3"/></svg>
+                  <span>Pitch video<br>swap for &lt;video&gt;</span>
                 </div>
               </div>
             </div>
           </div>
         </div>
       </details>
- 
+
       <!-- 02 — MEFS -->
       <details class="project-item" name="projects" id="mefs">
         <summary class="project-summary">
           <div class="project-summary-main">
             <span class="project-summary-num">02</span>
-            <span class="project-summary-title">Meteorological &amp; Environmental Station</span>
+            <span class="project-summary-title">MEFS — Meteorological and Energy Forecast Station</span>
             <span class="project-summary-desc">A physical sensor station cross-checked live against the OpenMeteo API.</span>
           </div>
           <div class="project-summary-side">
@@ -130,56 +183,96 @@
         </summary>
         <div class="project-details">
           <div class="project-details-inner">
-            <div class="project-details-body">
-              <div class="project-details-text">
-                <p>
-                  A physical weather station that reads temperature, humidity, and pressure from onboard sensors, then compares those live readings against the <strong>OpenMeteo API</strong> in real time —
-                  giving a direct, visible check on how accurate remote weather data actually is for a specific spot.
-                </p>
-                <h3>How it works</h3>
-                <p>
-                  Embedded firmware polls the sensor array on a fixed interval and pushes readings over serial to a small JavaScript front end, which fetches the matching OpenMeteo forecast for the same coordinates and timestamp and displays both side by side.
-                  Most of the engineering effort went into sensor wiring and validating that live and fetched data actually lined up — timestamp alignment turned out to be the trickiest part.
-                </p>
-                <div class="stack-pills">
-                  <span class="pill">Arduino</span>
-                  <span class="pill">Environmental Sensors</span>
-                  <span class="pill">JavaScript</span>
-                  <span class="pill">OpenMeteo API</span>
-                </div>
-                <div class="project-links">
-                  <a href="https://github.com/Corvo26/MEFS-EMAS-" class="project-link" target="_blank" rel="noopener">
-                    <svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 00-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0020 4.77 5.07 5.07 0 0019.91 1S18.73.65 16 2.48a13.38 13.38 0 00-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 005 4.77a5.44 5.44 0 00-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 009 18.13V22"/></svg>
-                    View on GitHub
-                  </a>
-                </div>
+            <div class="project-details-text">
+              <p>
+                A physical weather station that reads temperature, humidity, and pressure from onboard sensors, then compares those live readings against the <strong>OpenMeteo API</strong> in real time —
+                giving a direct, visible check on how accurate remote weather data actually is for a specific spot.
+              </p>
+              <h3>How it works</h3>
+              <p>
+                Embedded firmware polls the sensor array on a fixed interval and pushes readings over serial to a small JavaScript front end, which fetches the matching OpenMeteo forecast for the same coordinates and timestamp and displays both side by side.
+                Most of the engineering effort went into sensor wiring and validating that live and fetched data actually lined up — timestamp alignment turned out to be the trickiest part.
+              </p>
+              <div class="stat-row">
+                <div class="stat-chip"><span class="stat-num">3</span><span class="stat-label">Readings Compared Live</span></div>
+                <div class="stat-chip"><span class="stat-num">1</span><span class="stat-label">Week Chasing a Timestamp Bug</span></div>
               </div>
- 
-              <div class="media-stack">
+              <div class="stack-pills">
+                <span class="pill">Arduino</span>
+                <span class="pill">Environmental Sensors</span>
+                <span class="pill">JavaScript</span>
+                <span class="pill">OpenMeteo API</span>
+              </div>
+              <div class="project-links">
+                <a href="https://github.com/Corvo26/MEFS-EMAS-" class="project-link" target="_blank" rel="noopener">
+                  <svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 00-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0020 4.77 5.07 5.07 0 0019.91 1S18.73.65 16 2.48a13.38 13.38 0 00-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 005 4.77a5.44 5.44 0 00-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 009 18.13V22"/></svg>
+                  View on GitHub
+                </a>
+              </div>
+            </div>
+
+            <!-- GALLERY — replace each placeholder with a real <img>; replace the video
+                 placeholder with a real <video controls><source src="mefs-pitch.mp4" type="video/mp4"></video> -->
+            <div class="project-gallery">
+              <p class="gallery-label">Build gallery</p>
+              <div class="gallery-grid">
                 <div class="media-slot frame">
                   <div class="frame-corner tl"></div><div class="frame-corner tr"></div>
                   <div class="frame-corner bl"></div><div class="frame-corner br"></div>
                   <div class="frame-placeholder">
                     <svg fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24"><path d="M23 19a2 2 0 01-2 2H3a2 2 0 01-2-2V8a2 2 0 012-2h4l2-3h6l2 3h4a2 2 0 012 2z"/><circle cx="12" cy="13" r="4"/></svg>
-                    <span>Photo of the station<br>swap for &lt;img&gt;</span>
+                    <span>Build photo<br>swap for &lt;img&gt;</span>
+                  </div>
+                </div>
+                <div class="media-slot frame">
+                  <div class="frame-corner tl"></div><div class="frame-corner tr"></div>
+                  <div class="frame-corner bl"></div><div class="frame-corner br"></div>
+                  <div class="frame-placeholder">
+                    <svg fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24"><path d="M23 19a2 2 0 01-2 2H3a2 2 0 01-2-2V8a2 2 0 012-2h4l2-3h6l2 3h4a2 2 0 012 2z"/><circle cx="12" cy="13" r="4"/></svg>
+                    <span>Build photo<br>swap for &lt;img&gt;</span>
+                  </div>
+                </div>
+                <div class="media-slot frame">
+                  <div class="frame-corner tl"></div><div class="frame-corner tr"></div>
+                  <div class="frame-corner bl"></div><div class="frame-corner br"></div>
+                  <div class="frame-placeholder">
+                    <svg fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24"><path d="M23 19a2 2 0 01-2 2H3a2 2 0 01-2-2V8a2 2 0 012-2h4l2-3h6l2 3h4a2 2 0 012 2z"/><circle cx="12" cy="13" r="4"/></svg>
+                    <span>Build photo<br>swap for &lt;img&gt;</span>
+                  </div>
+                </div>
+                <div class="media-slot frame">
+                  <div class="frame-corner tl"></div><div class="frame-corner tr"></div>
+                  <div class="frame-corner bl"></div><div class="frame-corner br"></div>
+                  <div class="frame-placeholder">
+                    <svg fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24"><path d="M23 19a2 2 0 01-2 2H3a2 2 0 01-2-2V8a2 2 0 012-2h4l2-3h6l2 3h4a2 2 0 012 2z"/><circle cx="12" cy="13" r="4"/></svg>
+                    <span>Build photo<br>swap for &lt;img&gt;</span>
                   </div>
                 </div>
               </div>
+              <p class="gallery-label">Pitch presentation</p>
+              <div class="gallery-video frame">
+                <div class="frame-corner tl"></div><div class="frame-corner tr"></div>
+                <div class="frame-corner bl"></div><div class="frame-corner br"></div>
+                <div class="frame-placeholder">
+                  <svg fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24"><polygon points="5 3 19 12 5 21 5 3"/></svg>
+                  <span>Pitch video<br>swap for &lt;video&gt;</span>
+                </div>
+              </div>
             </div>
           </div>
         </div>
       </details>
- 
-      <!-- 03 — ML projects -->
-      <details class="project-item" name="projects" id="ml-projects">
+
+      <!-- 03 — Under Pressure (stress ML) -->
+      <details class="project-item" name="projects" id="under-pressure">
         <summary class="project-summary">
           <div class="project-summary-main">
             <span class="project-summary-num">03</span>
-            <span class="project-summary-title">Machine Learning Projects — Prediction from Real Datasets</span>
-            <span class="project-summary-desc">Two independent models: battle outcomes and stress-level prediction.</span>
+            <span class="project-summary-title">Under Pressure — Predicting Stress from Sleep &amp; Screen Time</span>
+            <span class="project-summary-desc">Comparing 5 ML models across 3 classification setups on 15,000 people.</span>
           </div>
           <div class="project-summary-side">
-            <span class="project-summary-year">3rd year</span>
+            <span class="project-summary-year">Final year · Team of 2</span>
             <span class="project-chevron">
               <svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><polyline points="6 9 12 15 18 9"/></svg>
             </span>
@@ -190,32 +283,49 @@
             <div class="project-details-body no-media">
               <div class="project-details-text">
                 <p>
-                  Two independent ML models built in Python. The first predicted <strong>military battle outcomes</strong> from historical conflict data.
-                  The second predicted <strong>stress levels</strong> from sleep and screen-time patterns.
-                  Both involved full pipelines: data cleaning, feature selection, model training, and evaluation.
+                  Under Pressure asks a simple question with a messy answer: can screen time and sleep habits predict how stressed someone is?
+                  Built for a Computational Learning course with <strong>Samuel Figueira</strong>, it compares five models — Neural Networks, SVM, Random Forest, Naive Bayes, and a Voting Classifier — across three versions of the same problem: binary (stressed / not), 5-class, and 10-class stress prediction, on a public 15,000-person dataset from Kaggle.
                 </p>
+                <p>
+                  The binary version turned out to be the easy one — every model landed around 92% accuracy, with daily screen time and sleep quality standing out as the strongest predictors (correlations of 0.88 and −0.86 with stress, respectively).
+                  Splitting stress into 5 or 10 finer classes made the problem noticeably harder, as expected — but even there, the models were rarely off by more than one class, so we added a tolerance-based accuracy metric to capture that.
+                  SMOTE helped balance the skewed classes, Optuna handled hyperparameter tuning, and Random Forest ended up the most practical choice once the number of classes grew.
+                </p>
+                <div class="stat-row">
+                  <div class="stat-chip"><span class="stat-num">15K</span><span class="stat-label">People in the Dataset</span></div>
+                  <div class="stat-chip"><span class="stat-num">5</span><span class="stat-label">Models Compared</span></div>
+                  <div class="stat-chip"><span class="stat-num">92%</span><span class="stat-label">Binary Accuracy</span></div>
+                </div>
                 <div class="stack-pills">
                   <span class="pill">Python</span>
                   <span class="pill">Scikit-learn</span>
+                  <span class="pill">PyTorch</span>
+                  <span class="pill">Optuna</span>
+                  <span class="pill">SMOTE</span>
                   <span class="pill">Pandas</span>
-                  <span class="pill">Kaggle datasets</span>
+                </div>
+                <div class="project-links">
+                  <a href="https://github.com/HerrPJT/UnderPressure" class="project-link" target="_blank" rel="noopener">
+                    <svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 00-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0020 4.77 5.07 5.07 0 0019.91 1S18.73.65 16 2.48a13.38 13.38 0 00-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 005 4.77a5.44 5.44 0 00-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 009 18.13V22"/></svg>
+                    View on GitHub
+                  </a>
                 </div>
               </div>
             </div>
           </div>
         </div>
       </details>
- 
-      <!-- 04 — Chat app -->
-      <details class="project-item" name="projects" id="chat-app">
+
+      <!-- 04 — One Battle After Another (battle outcome ML) -->
+      <details class="project-item" name="projects" id="one-battle-after-another">
         <summary class="project-summary">
           <div class="project-summary-main">
             <span class="project-summary-num">04</span>
-            <span class="project-summary-title">Client–Server Chat Application in C</span>
-            <span class="project-summary-desc">A Discord-inspired terminal chat app using POSIX sockets.</span>
+            <span class="project-summary-title">One Battle After Another — Predicting Battle Outcomes from 400 Years of History</span>
+            <span class="project-summary-desc">Predicting the result of 660 land battles fought between 1600 and 1973.</span>
           </div>
           <div class="project-summary-side">
-            <span class="project-summary-year">3rd year</span>
+            <span class="project-summary-year">Final year · Team of 2</span>
             <span class="project-chevron">
               <svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><polyline points="6 9 12 15 18 9"/></svg>
             </span>
@@ -226,30 +336,49 @@
             <div class="project-details-body no-media">
               <div class="project-details-text">
                 <p>
-                  A Discord-inspired terminal chat app built entirely in C. Supports multiple simultaneous clients via <strong>POSIX socket programming</strong>.
-                  Runs entirely in bash — no GUI, no dependencies beyond the standard library.
+                  Yes, the name is a nod to the film. Also built with <strong>Samuel Figueira</strong>, this project asks whether historical land battles follow patterns a model can pick up on —
+                  using CDB90, a dataset originally built by the US Army's Concepts Analysis Agency, covering 660 face-to-face battles fought between 1600 and 1973.
                 </p>
+                <p>
+                  After trimming 169 raw variables down to a smaller set with clean, interpretable meaning — air superiority, the element of surprise, troop strength, terrain, weather —
+                  we trained three simple models: Decision Trees, K-Nearest Neighbours, and Random Forest.
+                  Random Forest came out ahead at 70.4% accuracy, with defender troop strength and defensive-line width as the strongest predictors — interestingly, the opposite of what the more interpretable Decision Tree pointed to first (air superiority and the surprise factor).
+                  The dataset's own limitations — incomplete records, subjective variables like troop morale — cap how far this can go, but it's a decent example of Machine Learning finding real structure in a historical, human, distinctly messy phenomenon.
+                </p>
+                <div class="stat-row">
+                  <div class="stat-chip"><span class="stat-num">660</span><span class="stat-label">Battles Analyzed</span></div>
+                  <div class="stat-chip"><span class="stat-num">1600–1973</span><span class="stat-label">Date Range</span></div>
+                  <div class="stat-chip"><span class="stat-num">70.4%</span><span class="stat-label">Best Accuracy (Random Forest)</span></div>
+                </div>
                 <div class="stack-pills">
-                  <span class="pill">C</span>
-                  <span class="pill">POSIX Sockets</span>
-                  <span class="pill">Linux / Bash</span>
+                  <span class="pill">Python</span>
+                  <span class="pill">Pandas</span>
+                  <span class="pill">Scikit-learn</span>
+                  <span class="pill">Decision Trees</span>
+                  <span class="pill">Random Forest</span>
+                </div>
+                <div class="project-links">
+                  <a href="https://github.com/HerrPJT/One-Battle-after-Another" class="project-link" target="_blank" rel="noopener">
+                    <svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 00-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0020 4.77 5.07 5.07 0 0019.91 1S18.73.65 16 2.48a13.38 13.38 0 00-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 005 4.77a5.44 5.44 0 00-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 009 18.13V22"/></svg>
+                    View on GitHub
+                  </a>
                 </div>
               </div>
             </div>
           </div>
         </div>
       </details>
- 
-      <!-- 05 — Tic-Tac-Toe -->
-      <details class="project-item" name="projects" id="tictactoe">
+
+      <!-- 05 — C-Cord (chat app) -->
+      <details class="project-item" name="projects" id="chat-app">
         <summary class="project-summary">
           <div class="project-summary-main">
             <span class="project-summary-num">05</span>
-            <span class="project-summary-title">Tic-Tac-Toe in C++</span>
-            <span class="project-summary-desc">Terminal game with three modes and adjustable difficulty.</span>
+            <span class="project-summary-title">C-Cord — A Discord-Style Chat Server in C</span>
+            <span class="project-summary-desc">An 8-person Computer Networks project — from blocking sockets to real-time I/O multiplexing.</span>
           </div>
           <div class="project-summary-side">
-            <span class="project-summary-year">1st year</span>
+            <span class="project-summary-year">Team of 8 · 3 phases</span>
             <span class="project-chevron">
               <svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><polyline points="6 9 12 15 18 9"/></svg>
             </span>
@@ -260,10 +389,73 @@
             <div class="project-details-body no-media">
               <div class="project-details-text">
                 <p>
-                  Terminal game with three game modes and adjustable difficulty levels. A first serious project in C++ — the language that underpins most of what I've worked on since.
+                  C-Cord was a Computer Networks course project built by a team of eight, evolving over three phases into something that behaves like a real chat platform.
+                  Phase 1 used simple blocking sockets for registration, login, and basic commands.
+                  Phase 2 added persistence and an admin role, with the server forking a new process per client to handle several people at once.
+                  Phase 3 replaced that with <strong>select()-based I/O multiplexing</strong> — a single process watching every client socket at once — adding real-time channels, private messaging, and peer-to-peer file transfer over UDP.
                 </p>
+                <p>
+                  My role shifted across phases: I was Risk &amp; Testing Manager, later Client, Quality, Risk &amp; Testing Manager — responsible for the risk plans and test plans across all three phases — and I implemented the direct <strong>UDP file-transfer feature</strong> in the final one.
+                </p>
+                <div class="stat-row">
+                  <div class="stat-chip"><span class="stat-num">8</span><span class="stat-label">Team Members</span></div>
+                  <div class="stat-chip"><span class="stat-num">3</span><span class="stat-label">Project Phases</span></div>
+                  <div class="stat-chip"><span class="stat-num">36</span><span class="stat-label">Tests Written</span></div>
+                </div>
+                <div class="stack-pills">
+                  <span class="pill">C</span>
+                  <span class="pill">TCP / UDP Sockets</span>
+                  <span class="pill">select()</span>
+                  <span class="pill">fork()</span>
+                  <span class="pill">POSIX</span>
+                </div>
+                <div class="project-links">
+                  <a href="https://github.com/Corvo26/c-cord-2fase" class="project-link" target="_blank" rel="noopener">
+                    <svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 00-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0020 4.77 5.07 5.07 0 0019.91 1S18.73.65 16 2.48a13.38 13.38 0 00-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 005 4.77a5.44 5.44 0 00-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 009 18.13V22"/></svg>
+                    View on GitHub
+                  </a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </details>
+
+      <!-- 06 — Tic-Tac-Toe -->
+      <details class="project-item" name="projects" id="tictactoe">
+        <summary class="project-summary">
+          <div class="project-summary-main">
+            <span class="project-summary-num">06</span>
+            <span class="project-summary-title">Tic-Tac-Toe in C++</span>
+            <span class="project-summary-desc">OOP terminal game with three difficulty levels and a persistent leaderboard.</span>
+          </div>
+          <div class="project-summary-side">
+            <span class="project-summary-year">1st year · Team of 2</span>
+            <span class="project-chevron">
+              <svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><polyline points="6 9 12 15 18 9"/></svg>
+            </span>
+          </div>
+        </summary>
+        <div class="project-details">
+          <div class="project-details-inner">
+            <div class="project-details-body no-media">
+              <div class="project-details-text">
+                <p>
+                  A two-part introduction to Object-Oriented Programming in C++, built with <strong>Samuel Figueira</strong>.
+                  The first version structures the game around three classes — board, computer, and user — with three AI difficulty levels (the harder ones checking the board ahead of time to win or block when possible), a Top 10 leaderboard sorted with bubble sort, and save/load support using pointers so a game can resume exactly where it left off.
+                </p>
+                <p>
+                  The second miniproject added an "advanced" difficulty that learns from its own game history — checking past matches on the same board state before deciding a move — plus player-vs-player and computer-vs-computer modes, a full move-by-move replay of each game, and rebuilt the leaderboard as a linked list to bring in dynamic memory allocation.
+                </p>
+                <div class="stat-row">
+                  <div class="stat-chip"><span class="stat-num">3</span><span class="stat-label">Difficulty Levels</span></div>
+                  <div class="stat-chip"><span class="stat-num">2</span><span class="stat-label">Miniprojects</span></div>
+                </div>
                 <div class="stack-pills">
                   <span class="pill">C++</span>
+                  <span class="pill">OOP</span>
+                  <span class="pill">File I/O</span>
+                  <span class="pill">Linked Lists</span>
                 </div>
                 <div class="project-links">
                   <a href="https://github.com/HerrPJT/Tic-Tac-Toe" class="project-link" target="_blank" rel="noopener">
@@ -276,11 +468,11 @@
           </div>
         </div>
       </details>
- 
+
     </div>
   </div>
 </section>
- 
+
 <footer>
   <div class="footer-inner">
     <span class="footer-tag">Pedro Tomás · Coimbra &amp; Helsinki · 2026</span>
@@ -291,6 +483,6 @@
     </div>
   </div>
 </footer>
- 
+
 </body>
 </html>

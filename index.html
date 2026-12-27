@@ -4,6 +4,16 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Pedro Tomás</title>
+  <meta name="description" content="Pedro Tomás — Electrical Engineering graduate heading into an MSc in Robotics. Robotic arms, embedded ML, and things that sense, move, and decide.">
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Pedro Tomás">
+  <meta property="og:description" content="Electrical Engineering graduate heading into an MSc in Robotics. Robotic arms, embedded ML, and things that sense, move, and decide.">
+  <meta property="og:image" content="og-image.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Pedro Tomás">
+  <meta name="twitter:description" content="Electrical Engineering graduate heading into an MSc in Robotics. Robotic arms, embedded ML, and things that sense, move, and decide.">
+  <meta name="twitter:image" content="og-image.png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Space+Mono:wght@400;700&family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
@@ -19,6 +29,7 @@
     <li><a href="about.html">About</a></li>
     <li><a href="projects.html">Projects</a></li>
     <li><a href="favorites.html">Favorites</a></li>
+    <li><a href="beyond.html">Beyond</a></li>
     <li><a href="index.html#contact" class="nav-cta">Contact</a></li>
   </ul>
 </nav>
@@ -31,18 +42,18 @@
         <div class="hero-eyebrow">Available for research &amp; internship roles</div>
         <h1 class="hero-name">Pedro Tomás</h1>
         <p class="hero-role"><span id="role-text"></span><span id="cursor"></span></p>
+        <div class="status-line"><span class="status-dot"></span>Status: prototyping B.R.A.T. v2 · learning ROS2 · Coimbra → Helsinki, Sept 2026</div>
         <p class="hero-bio">
-          <p>
-          I build things that sense, move, and decide; <br> 
+          I build things that sense, move, and decide; <br>
           EE degree at <strong>Universidade de Coimbra</strong> done; <br>
           Robotics MSc and an Erasmus at <strong>Aalto University</strong> next.
-        </p> <br>
+        </p>
         <div class="hero-actions">
-          <a href="projects.html" class="btn-primary">
+          <a href="projects.html" class="btn-primary" data-snap="Projects">
             <svg width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg>
             See my projects
           </a>
-          <a href="Pedro_Tomas_CV_Updated.pdf" class="btn-ghost" download>
+          <a href="Pedro_Tomas_CV_Updated.pdf" class="btn-ghost" download data-snap="Download CV">
             <svg width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M21 15v4a2 2 0 01-2 2H5a2 2 0 01-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
             Download CV
           </a>
@@ -51,7 +62,8 @@
 
       <!-- PHOTO — replace the placeholder div below with:
            <img src="your-photo.jpg" alt="Pedro Tomás"> -->
-      <div class="hero-photo-frame frame">
+      <figure class="hero-photo">
+      <div class="hero-photo-frame frame" data-snap="Subject">
         <div class="frame-corner tl"></div>
         <div class="frame-corner tr"></div>
         <div class="frame-corner bl"></div>
@@ -61,6 +73,8 @@
           <span>Photo goes here<br>swap this block for &lt;img&gt;</span>
         </div>
       </div>
+      <figcaption class="hero-photo-caption">Usually somewhere between a datasheet and a deadline.</figcaption>
+      </figure>
     </div>
   </div>
   <div class="hero-scroll">
@@ -78,10 +92,12 @@
     <div class="about-teaser-grid">
       <div class="about-teaser-text">
         <p>
-          I'm Pedro — part dreamer, part continuous learner, and someone who's happiest crossing disciplines to get something working. Most of my projects start the same way: a goal, an outcome, and me figuring out which mix of hardware, code, and stubbornness gets me there.
+          I'm Pedro — part dreamer, part continuous learner, and someone who's happiest crossing disciplines to get something working.
+          Most of my projects start the same way: a goal, an outcome, and me figuring out which mix of hardware, code, and stubbornness gets me there.
         </p>
         <p>
-          Robotics is where that instinct found a home — a field growing fast enough to touch industry, healthcare, and autonomous vehicles all at once, and increasingly inseparable from AI. It's the direction I chose on purpose, and the one I'm heading to Aalto University to study further this fall.
+          Robotics is where that instinct found a home — a field growing fast enough to touch industry, healthcare, and autonomous vehicles all at once, and increasingly inseparable from AI.
+          It's the direction I chose on purpose, and the one I'm heading to <strong>Aalto University</strong> to study further this fall.
         </p>
         <a href="about.html" class="teaser-link">
           Read the full story
@@ -135,17 +151,17 @@
       <a href="projects.html#mefs" class="teaser-project-row">
         <span class="teaser-project-num">02</span>
         <div>
-          <div class="teaser-project-title">Meteorological &amp; Environmental Station</div>
+          <div class="teaser-project-title">MEFS — Meteorological and Energy Forecast Station</div>
           <p class="teaser-project-desc">A physical sensor station reading temperature, humidity, and pressure — cross-checked live against the OpenMeteo API.</p>
         </div>
         <span class="teaser-project-arrow"><svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></span>
       </a>
 
-      <a href="projects.html#ml-projects" class="teaser-project-row">
+      <a href="projects.html#under-pressure" class="teaser-project-row">
         <span class="teaser-project-num">03</span>
         <div>
-          <div class="teaser-project-title">ML Prediction from Real Datasets</div>
-          <p class="teaser-project-desc">Two independent models — predicting battle outcomes from historical data, and stress levels from sleep and screen-time patterns.</p>
+          <div class="teaser-project-title">Under Pressure &amp; One Battle After Another</div>
+          <p class="teaser-project-desc">Two ML challenges — predicting stress levels from sleep and screen time, and battle outcomes from 400 years of history.</p>
         </div>
         <span class="teaser-project-arrow"><svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></span>
       </a>
